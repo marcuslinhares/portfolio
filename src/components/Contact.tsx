@@ -13,9 +13,9 @@ export default function Contact() {
         <div className="w-12 h-1 bg-primary rounded-full mb-6 mx-auto" />
 
         <p className="text-muted mb-10 max-w-lg mx-auto leading-relaxed">
-          Estou aberto a oportunidades como Desenvolvedor Full Stack Júnior
-          (home office). Se tiver um projeto interessante ou quiser trocar uma
-          ideia, me chama!
+          Estou aberto a oportunidades em desenvolvimento, engenharia de software
+          ou IA aplicada (home office). Se tiver um projeto interessante ou quiser
+          trocar uma ideia, me chama!
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
