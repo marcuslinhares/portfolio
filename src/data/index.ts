@@ -25,7 +25,7 @@ export const personalData = {
   name: "Marcus Linhares",
   title: "Full Stack Engineer | Applied AI Engineer",
   headline:
-    "Spring Boot · Nest.js · React · Angular · Flutter · AI Agents · LangChain",
+    "Spring Boot · Nest.js · React · Angular · Flutter · AI Agents · LangChain · LangGraph · WhatsApp API",
   email: "marcusviniciuslinhares543@gmail.com",
   phone: "(88) 99284-7861",
   location: "Russas, Ceará, Brasil",
@@ -39,15 +39,18 @@ export const skills: Skill[] = [
   { name: "TypeScript / Nest.js", category: "backend" },
   { name: "Node.js", category: "backend" },
   { name: "Python", category: "backend" },
+  { name: "PHP", category: "backend" },
+  { name: "Go", category: "backend" },
   { name: "PostgreSQL", category: "backend" },
+  { name: "MySQL", category: "backend" },
   { name: "MongoDB", category: "backend" },
   { name: "Redis", category: "backend" },
-  { name: "Go", category: "backend" },
   { name: "REST APIs", category: "backend" },
   { name: "React", category: "frontend" },
   { name: "Next.js", category: "frontend" },
   { name: "Angular", category: "frontend" },
   { name: "Vue.js", category: "frontend" },
+  { name: "Astro", category: "frontend" },
   { name: "Tailwind CSS", category: "frontend" },
   { name: "HTML / CSS", category: "frontend" },
   { name: "Flutter", category: "mobile" },
@@ -55,9 +58,11 @@ export const skills: Skill[] = [
   { name: "CI/CD (GitHub Actions)", category: "devops" },
   { name: "Linux", category: "devops" },
   { name: "Git", category: "devops" },
+  { name: "Nginx", category: "devops" },
   { name: "Supabase", category: "backend" },
+  { name: "LangChain / LangGraph", category: "ai" },
+  { name: "WhatsApp API / Meta API", category: "ai" },
   { name: "AI Agents / LLM", category: "ai" },
-  { name: "WhatsApp API", category: "ai" },
   { name: "n8n", category: "ai" },
   { name: "Dify", category: "ai" },
 ];
@@ -166,9 +171,18 @@ export const projects: Project[] = [
 
 export const experiences: Experience[] = [
   {
+    company: "Brajan Sistemas",
+    role: "Programador",
+    period: "agosto de 2026 — Presente",
+    location: "Russas, CE",
+    description:
+      "Atuação como programador no desenvolvimento e manutenção de sistemas da empresa.",
+    achievements: [],
+  },
+  {
     company: "Cerâmica Acert na Telha",
     role: "Desenvolvedor AI Trainer & FullStack",
-    period: "maio de 2026 — Presente",
+    period: "maio de 2026 — agosto de 2026",
     location: "Russas, CE",
     description:
       "Desenvolvimento do sistema CRM Monitoro e da assistente de vendas online Luna AI, agente inteligente integrado à API do WhatsApp/Meta para automação de vendas e atendimento.",
@@ -249,7 +263,6 @@ export const education = [
 
 export const certifications = [
   "Bootcamp Bradesco GenAI, Dados & Cyber (52h) — DIO, 2026",
-  "Bootcamp GitHub Copilot (35h) — DIO, 2026",
   "Versionamento de Código com Git e GitHub",
   "Introdução ao MongoDB — Nerds UFC",
   "Modelagem de Dados no Power BI",
