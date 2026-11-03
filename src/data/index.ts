@@ -176,8 +176,13 @@ export const experiences: Experience[] = [
     period: "agosto de 2026 — Presente",
     location: "Russas, CE",
     description:
-      "Atuação como programador no desenvolvimento e manutenção de sistemas da empresa.",
-    achievements: [],
+      "Desenvolvimento do sistema interno que administra clientes e revendas da empresa — geração e gestão das licenças dos softwares/produtos que a Brajan vende e aluga.",
+    achievements: [
+      "Sistema de gestão de clientes, revendas e licenciamento de produtos",
+      "Back-end em Laravel com MySQL + MongoDB",
+      "Front-end em React",
+      "Infraestrutura na AWS com integrações de pagamento (Sicoob)",
+    ],
   },
   {
     company: "Cerâmica Acert na Telha",
