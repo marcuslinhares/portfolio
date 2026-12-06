@@ -10,6 +10,10 @@ type Message = {
   content: string;
 };
 
+const CHAT_API_URL =
+  process.env.NEXT_PUBLIC_CHAT_API_URL ||
+  "https://api.marcuslinhares.com/api/chat";
+
 const INITIAL_MESSAGE: Message = {
   role: "assistant",
   content: "Olá! 👋 Sou o assistente virtual do Marcus. Pergunte sobre habilidades, experiência, projetos ou qualquer coisa sobre ele!",
@@ -38,7 +42,7 @@ export default function ChatWidget() {
     setMessages((m) => [...m, { role: "user", content: text }]);
     setLoading(true);
     try {
-      const res = await fetch("/api/chat", {
+      const res = await fetch(CHAT_API_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ message: text }),

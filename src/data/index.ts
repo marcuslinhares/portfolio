@@ -23,9 +23,9 @@ export interface Skill {
 
 export const personalData = {
   name: "Marcus Linhares",
-  title: "Full Stack Engineer | Applied AI Engineer",
+  title: "Desenvolvedor Full Stack",
   headline:
-    "Spring Boot · Nest.js · React · Angular · Flutter · AI Agents · LangChain · LangGraph · WhatsApp API",
+    "Laravel · React · AWS · Docker · MySQL · MongoDB · AI Agents · WhatsApp API",
   email: "marcusviniciuslinhares543@gmail.com",
   phone: "(88) 99284-7861",
   location: "Russas, Ceará, Brasil",

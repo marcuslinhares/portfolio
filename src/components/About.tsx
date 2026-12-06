@@ -41,21 +41,23 @@ export default function About() {
           {/* Texto */}
           <div className="md:col-span-3 space-y-4 text-muted leading-relaxed">
             <p>
-              Desenvolvedor Fullstack com experiência em engenharia de software
-              e otimização de processos. Construí uma base sólida desde o ensino
-              médio técnico e consolidei minha experiência de mercado atuando
-              como Desenvolvedor Trainee na Colmeia Soluções em Tecnologia, com
-              foco na implantação de sistemas em produção e no desenvolvimento de
-              aplicações com Spring Boot, Nest.js, React, Angular e ecossistema
-              DevOps (Docker, CI/CD, Linux). Graduando em Ciência da Computação
-              pela Universidade Federal do Ceará, trago vivência na criação de
-              projetos de impacto educacional e no desenvolvimento de plataformas
-              SaaS multi-tenant a partir do meu ambiente local. Atualmente
-              desenvolvo agentes de IA integrados à API do WhatsApp/Meta e
-              Evolution API para automação de vendas, como a assistente Luna AI
-              em operação na Cerâmica Acert na Telha e Auto Agent na Colmeia.
-              Busco oportunidades onde eu possa continuar evoluindo tecnicamente
-              e entregando valor através de código eficiente e bem estruturado.
+              Desenvolvedor Full Stack (Pleno) na Brajan Sistemas desde
+              agosto de 2026, atuando 100% remoto no sistema interno que
+              administra clientes e revendas da empresa — geração e gestão
+              das licenças dos softwares/produtos que a Brajan vende e aluga
+              (back-end em Laravel com MySQL + MongoDB, front-end em React,
+              infraestrutura na AWS com integrações de pagamento via Sicoob).
+              Construí minha base desde o ensino médio técnico em informática
+              e consolidei experiência de mercado como Desenvolvedor Trainee
+              na Colmeia Soluções em Tecnologia, com sistemas em produção em
+              Spring Boot, Nest.js, React e ecossistema DevOps (Docker, CI/CD,
+              Linux). Graduando em Ciência da Computação pela Universidade
+              Federal do Ceará, também desenvolvo agentes de IA integrados à
+              API do WhatsApp/Meta e Evolution API para automação de vendas,
+              como a assistente Luna AI em operação na Cerâmica Acert na
+              Telha. Busco oportunidades onde eu possa continuar evoluindo
+              tecnicamente e entregando valor através de código eficiente e
+              bem estruturado.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">

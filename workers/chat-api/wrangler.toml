@@ -1,0 +1,12 @@
+name = "portfolio-chat-api"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+account_id = "aba5841049240b2bca2d3c134807c25b"
+
+# Liga o Worker ao dominio proprio. O deploy cria o binding sozinho;
+# nao criar a rota por API (gera rota orfa que quebra o deploy).
+routes = [
+  { pattern = "api.marcuslinhares.com/*", zone_name = "marcuslinhares.com" }
+]
