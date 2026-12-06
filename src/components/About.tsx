@@ -41,23 +41,17 @@ export default function About() {
           {/* Texto */}
           <div className="md:col-span-3 space-y-4 text-muted leading-relaxed">
             <p>
-              Desenvolvedor Full Stack (Pleno) na Brajan Sistemas desde
-              agosto de 2026, atuando 100% remoto no sistema interno que
-              administra clientes e revendas da empresa — geração e gestão
-              das licenças dos softwares/produtos que a Brajan vende e aluga
-              (back-end em Laravel com MySQL + MongoDB, front-end em React,
-              infraestrutura na AWS com integrações de pagamento via Sicoob).
-              Construí minha base desde o ensino médio técnico em informática
-              e consolidei experiência de mercado como Desenvolvedor Trainee
-              na Colmeia Soluções em Tecnologia, com sistemas em produção em
-              Spring Boot, Nest.js, React e ecossistema DevOps (Docker, CI/CD,
-              Linux). Graduando em Ciência da Computação pela Universidade
-              Federal do Ceará, também desenvolvo agentes de IA integrados à
-              API do WhatsApp/Meta e Evolution API para automação de vendas,
-              como a assistente Luna AI em operação na Cerâmica Acert na
-              Telha. Busco oportunidades onde eu possa continuar evoluindo
-              tecnicamente e entregando valor através de código eficiente e
-              bem estruturado.
+              Desenvolvedor Full Stack e Applied AI Engineer com experiência
+              na construção e operação de sistemas em produção. Atualmente na
+              Brajan Sistemas (remoto), trabalhando com Laravel, React.js,
+              AWS, MySQL e Docker. Antes disso, na Cerâmica Acert na Telha e
+              na Colmeia Soluções em Tecnologia, entreguei plataformas SaaS
+              multi-tenant, sistemas públicos e agentes de IA integrados à
+              API do WhatsApp/Meta (Luna AI e AutoAgent). Minha stack inclui
+              ainda Next.js, Angular, Vue.js, Flutter, Spring Boot, Nest.js,
+              Node.js, Java, Python, PostgreSQL, MongoDB, Redis, LangChain,
+              N8N e CI/CD. Graduando em Ciência da Computação pela UFC, com
+              prática em backend, frontend, cloud e automação de processos.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">

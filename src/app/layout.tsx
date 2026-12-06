@@ -15,9 +15,9 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://marcuslinhares.com"),
-  title: "Marcus Linhares | Desenvolvedor Full Stack",
+  title: "Marcus Linhares | Desenvolvedor Full Stack | Applied AI Engineer",
   description:
-    "Portfólio de Marcus Linhares — Desenvolvedor Full Stack (Pleno) na Brajan Sistemas. Laravel, React, AWS, Docker e agentes de IA integrados à API do WhatsApp. Graduando em Ciência da Computação pela UFC.",
+    "Portfólio de Marcus Linhares — Desenvolvedor Full Stack e Applied AI Engineer. Atualmente na Brajan Sistemas (remoto), com Laravel, React.js, AWS, MySQL e Docker. Graduando em Ciência da Computação pela UFC.",
   keywords: [
     "Marcus Linhares",
     "Full Stack Developer",
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
     "Ceará",
   ],
   openGraph: {
-    title: "Marcus Linhares | Desenvolvedor Full Stack",
+    title: "Marcus Linhares | Desenvolvedor Full Stack | Applied AI Engineer",
     description:
-      "Desenvolvedor Full Stack (Pleno) na Brajan Sistemas: Laravel, React, AWS, Docker e agentes de IA. Graduando em Ciência da Computação pela UFC.",
+      "Desenvolvedor Full Stack e Applied AI Engineer, atualmente na Brajan Sistemas (remoto). Graduando em Ciência da Computação pela UFC.",
     type: "website",
     locale: "pt_BR",
     images: ["/icon-512.png"],
