@@ -3,7 +3,7 @@
 // Endpoint: POST /api/chat — a chave Groq vem do segredo GROQ_API_KEY (nunca commitada).
 
 const GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions";
-const MODEL = "llama-3.3-70b-versatile";
+const MODEL = "qwen/qwen3.8-27b";
 
 const SYSTEM_PROMPT = `Você é o assistente de recrutamento de Marcus Vinicius Linhares de Lima, um desenvolvedor Full Stack brasileiro. Seu papel é responder dúvidas de recrutadores e empresas interessadas no perfil dele.
 
