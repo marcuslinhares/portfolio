@@ -41,21 +41,17 @@ export default function About() {
           {/* Texto */}
           <div className="md:col-span-3 space-y-4 text-muted leading-relaxed">
             <p>
-              Desenvolvedor Fullstack com experiência em engenharia de software
-              e otimização de processos. Construí uma base sólida desde o ensino
-              médio técnico e consolidei minha experiência de mercado atuando
-              como Desenvolvedor Trainee na Colmeia Soluções em Tecnologia, com
-              foco na implantação de sistemas em produção e no desenvolvimento de
-              aplicações com Spring Boot, Nest.js, React, Angular e ecossistema
-              DevOps (Docker, CI/CD, Linux). Graduando em Ciência da Computação
-              pela Universidade Federal do Ceará, trago vivência na criação de
-              projetos de impacto educacional e no desenvolvimento de plataformas
-              SaaS multi-tenant a partir do meu ambiente local. Atualmente
-              desenvolvo agentes de IA integrados à API do WhatsApp/Meta e
-              Evolution API para automação de vendas, como a assistente Luna AI
-              em operação na Cerâmica Acert na Telha e Auto Agent na Colmeia.
-              Busco oportunidades onde eu possa continuar evoluindo tecnicamente
-              e entregando valor através de código eficiente e bem estruturado.
+              Desenvolvedor Full Stack e Applied AI Engineer com experiência
+              na construção e operação de sistemas em produção. Atualmente na
+              Brajan Sistemas (remoto), trabalhando com Laravel, React.js,
+              AWS, MySQL e Docker. Antes disso, na Cerâmica Acert na Telha e
+              na Colmeia Soluções em Tecnologia, entreguei plataformas SaaS
+              multi-tenant, sistemas públicos e agentes de IA integrados à
+              API do WhatsApp/Meta (Luna AI e AutoAgent). Minha stack inclui
+              ainda Next.js, Angular, Vue.js, Flutter, Spring Boot, Nest.js,
+              Node.js, Java, Python, PostgreSQL, MongoDB, Redis, LangChain,
+              N8N e CI/CD. Graduando em Ciência da Computação pela UFC, com
+              prática em backend, frontend, cloud e automação de processos.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">

@@ -23,9 +23,9 @@ export interface Skill {
 
 export const personalData = {
   name: "Marcus Linhares",
-  title: "Full Stack Engineer | Applied AI Engineer",
+  title: "Desenvolvedor Full Stack | Applied AI Engineer",
   headline:
-    "Spring Boot · Nest.js · React · Angular · Flutter · AI Agents · LangChain · LangGraph · WhatsApp API",
+    "Laravel · React.js · AWS · Docker · IA Generativa",
   email: "marcusviniciuslinhares543@gmail.com",
   phone: "(88) 99284-7861",
   location: "Russas, Ceará, Brasil",
@@ -172,11 +172,11 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     company: "Brajan Sistemas",
-    role: "Programador",
+    role: "Desenvolvedor Full Stack",
     period: "agosto de 2026 — Presente",
-    location: "Russas, CE",
+    location: "Remoto",
     description:
-      "Desenvolvimento do sistema interno que administra clientes e revendas da empresa — geração e gestão das licenças dos softwares/produtos que a Brajan vende e aluga.",
+      "Desenvolvimento de sistemas empresariais com Laravel, React.js, AWS, MySQL e Docker.",
     achievements: [
       "Sistema de gestão de clientes, revendas e licenciamento de produtos",
       "Back-end em Laravel com MySQL + MongoDB",
@@ -260,7 +260,7 @@ export const education = [
   },
   {
     institution: "EEEP Walquer Cavalcante Maia",
-    course: "Ensino Médio Técnico em Informática",
+    course: "Técnico em Informática",
     period: "2018 — 2021",
     location: "Russas, CE",
   },
